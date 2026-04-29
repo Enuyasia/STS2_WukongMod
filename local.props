@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <SteamLibraryPath>D:/steam/steamapps</SteamLibraryPath>
+    <GodotPath>D:/Godot_v4.5.1-stable_mono_win64/Godot_v4.5.1-stable_mono_win64.exe</GodotPath>
+  </PropertyGroup>
+</Project>

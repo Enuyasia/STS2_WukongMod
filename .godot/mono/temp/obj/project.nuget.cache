@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "XqullI+NK9A=",
+  "success": true,
+  "projectFilePath": "D:\\STS2_WukongMod\\WukongMod.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\43202\\.nuget\\packages\\alchyr.sts2.baselib\\3.0.8\\alchyr.sts2.baselib.3.0.8.nupkg.sha512",
+    "C:\\Users\\43202\\.nuget\\packages\\alchyr.sts2.modanalyzers\\0.1.9\\alchyr.sts2.modanalyzers.0.1.9.nupkg.sha512",
+    "C:\\Users\\43202\\.nuget\\packages\\bepinex.assemblypublicizer.msbuild\\0.4.3\\bepinex.assemblypublicizer.msbuild.0.4.3.nupkg.sha512",
+    "C:\\Users\\43202\\.nuget\\packages\\godot.sourcegenerators\\4.5.1\\godot.sourcegenerators.4.5.1.nupkg.sha512",
+    "C:\\Users\\43202\\.nuget\\packages\\godotsharp\\4.5.1\\godotsharp.4.5.1.nupkg.sha512",
+    "C:\\Users\\43202\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.15\\microsoft.netcore.app.ref.9.0.15.nupkg.sha512",
+    "C:\\Users\\43202\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.15\\microsoft.windowsdesktop.app.ref.9.0.15.nupkg.sha512",
+    "C:\\Users\\43202\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.15\\microsoft.aspnetcore.app.ref.9.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}

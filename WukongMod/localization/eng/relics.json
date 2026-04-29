@@ -1,0 +1,8 @@
+{
+  "WUKONGMOD-GOLDEN_STAFF_SHARD.title": "Golden Staff Shard",
+  "WUKONGMOD-GOLDEN_STAFF_SHARD.description": "At the start of each combat, gain [gold]Golden Staff[/gold]. At the end of each turn, gain temporary [gold]Strength[/gold] equal to the number of Attack cards played this turn (lasts until end of next turn).",
+  "WUKONGMOD-GOLDEN_STAFF_SHARD.flavor": "Every legend starts somewhere.",
+  "WUKONGMOD-AWAKENED_GOLDEN_STAFF.title": "Awakened Golden Staff",
+  "WUKONGMOD-AWAKENED_GOLDEN_STAFF.description": "The staff fragment has awakened. Its power stirs within.",
+  "WUKONGMOD-AWAKENED_GOLDEN_STAFF.flavor": "True power is not given — it is earned."
+}

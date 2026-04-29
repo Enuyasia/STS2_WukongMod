@@ -1,0 +1,16 @@
+{
+  "WUKONGMOD-WUKONG_CHARACTER.title": "Wukong",
+  "WUKONGMOD-WUKONG_CHARACTER.titleObject": "Wukong",
+  "WUKONGMOD-WUKONG_CHARACTER.description": "The Monkey King. A warrior of legend who defied heaven itself.",
+  "WUKONGMOD-WUKONG_CHARACTER.pronounSubject": "he",
+  "WUKONGMOD-WUKONG_CHARACTER.pronounObject": "him",
+  "WUKONGMOD-WUKONG_CHARACTER.pronounPossessive": "his",
+  "WUKONGMOD-WUKONG_CHARACTER.possessiveAdjective": "his",
+  "WUKONGMOD-WUKONG_CHARACTER.goldMonologue": "[sine]I should preserve my gold for later.[/sine]",
+  "WUKONGMOD-WUKONG_CHARACTER.eventDeathPrevention": "I still have one more trick.",
+  "WUKONGMOD-WUKONG_CHARACTER.aromaPrinciple": "[sine][color=#D4A030]Discipline starts with breathing.[/color][/sine]",
+  "WUKONGMOD-WUKONG_CHARACTER.cardsModifierTitle": "Wukong Cards",
+  "WUKONGMOD-WUKONG_CHARACTER.cardsModifierDescription": "Wukong cards will now appear in rewards and shops.",
+  "WUKONGMOD-WUKONG_CHARACTER.banter.alive.endTurnPing": "Your move.",
+  "WUKONGMOD-WUKONG_CHARACTER.banter.dead.endTurnPing": "Not done yet."
+}

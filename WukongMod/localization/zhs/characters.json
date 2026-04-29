@@ -1,0 +1,16 @@
+{
+  "WUKONGMOD-WUKONG_CHARACTER.title": "悟空",
+  "WUKONGMOD-WUKONG_CHARACTER.titleObject": "悟空",
+  "WUKONGMOD-WUKONG_CHARACTER.description": "马喽王",
+  "WUKONGMOD-WUKONG_CHARACTER.pronounSubject": "他",
+  "WUKONGMOD-WUKONG_CHARACTER.pronounObject": "他",
+  "WUKONGMOD-WUKONG_CHARACTER.pronounPossessive": "他的",
+  "WUKONGMOD-WUKONG_CHARACTER.possessiveAdjective": "他的",
+  "WUKONGMOD-WUKONG_CHARACTER.goldMonologue": "金币要留到关键时刻。",
+  "WUKONGMOD-WUKONG_CHARACTER.eventDeathPrevention": "俺老孙还有后手。",
+  "WUKONGMOD-WUKONG_CHARACTER.aromaPrinciple": "修行先调息。",
+  "WUKONGMOD-WUKONG_CHARACTER.cardsModifierTitle": "修行",
+  "WUKONGMOD-WUKONG_CHARACTER.cardsModifierDescription": "被悟空训练加持的卡牌。",
+  "WUKONGMOD-WUKONG_CHARACTER.banter.alive.endTurnPing": "轮到你了。",
+  "WUKONGMOD-WUKONG_CHARACTER.banter.dead.endTurnPing": "还没结束。"
+}

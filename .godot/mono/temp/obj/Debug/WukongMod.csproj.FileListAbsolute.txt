@@ -1,0 +1,13 @@
+D:\STS2_WukongMod\.godot\mono\temp\bin\Debug\WukongMod.deps.json
+D:\STS2_WukongMod\.godot\mono\temp\bin\Debug\WukongMod.dll
+D:\STS2_WukongMod\.godot\mono\temp\bin\Debug\WukongMod.pdb
+D:\STS2_WukongMod\.godot\mono\temp\obj\Debug\WukongMod.csproj.AssemblyReference.cache
+D:\STS2_WukongMod\.godot\mono\temp\obj\Debug\WukongMod.IgnoresAccessChecksTo.cs
+D:\STS2_WukongMod\.godot\mono\temp\obj\Debug\WukongMod.GeneratedMSBuildEditorConfig.editorconfig
+D:\STS2_WukongMod\.godot\mono\temp\obj\Debug\WukongMod.AssemblyInfoInputs.cache
+D:\STS2_WukongMod\.godot\mono\temp\obj\Debug\WukongMod.AssemblyInfo.cs
+D:\STS2_WukongMod\.godot\mono\temp\obj\Debug\WukongMod.csproj.CoreCompileInputs.cache
+D:\STS2_WukongMod\.godot\mono\temp\obj\Debug\WukongMod.dll
+D:\STS2_WukongMod\.godot\mono\temp\obj\Debug\refint\WukongMod.dll
+D:\STS2_WukongMod\.godot\mono\temp\obj\Debug\WukongMod.pdb
+D:\STS2_WukongMod\.godot\mono\temp\obj\Debug\ref\WukongMod.dll

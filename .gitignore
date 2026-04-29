@@ -1,0 +1,29 @@
+# Godot
+.godot/
+export_presets.cfg
+export/
+*.zip
+
+# C# / Mono
+bin/
+obj/
+*.csproj.user
+*.sln.DotSettings.user
+.vs/
+
+# Visual Studio
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local configuration
+local.props
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml

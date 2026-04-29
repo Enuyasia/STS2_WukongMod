@@ -1,0 +1,4 @@
+D:\STS2_WukongMod\.godot\mono\temp\bin\Release\publish\WukongMod.dll
+D:\STS2_WukongMod\.godot\mono\temp\bin\Release\publish\WukongMod.pdb
+D:\STS2_WukongMod\.godot\mono\temp\bin\Release\publish\GodotSharp.dll
+D:\STS2_WukongMod\.godot\mono\temp\bin\Release\publish\WukongMod.deps.json

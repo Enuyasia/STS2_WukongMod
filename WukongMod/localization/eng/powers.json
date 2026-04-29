@@ -1,0 +1,12 @@
+{
+  "WUKONGMOD-GOLDEN_STAFF_POWER.title": "Golden Staff",
+  "WUKONGMOD-GOLDEN_STAFF_POWER.description": "At the end of each turn, gain temporary Strength equal to the number of Attack cards played this turn (lasts until end of next turn).",
+  "WUKONGMOD-GOLDEN_STAFF_POWER.smartDescription": "At the end of each turn, gain temporary [gold]Strength[/gold] equal to the number of Attack cards played this turn (lasts until end of next turn).",
+  "WUKONGMOD-MIND_LIKE_STILL_WATER_POWER.title": "Mind Like Still Water",
+  "WUKONGMOD-MIND_LIKE_STILL_WATER_POWER.description": "For the rest of this combat, before you draw each turn: if you played no Attack cards last turn, choose a card from your draw pile and add it to your hand.",
+  "WUKONGMOD-MIND_LIKE_STILL_WATER_POWER.smartDescription": "For the rest of this combat, before you draw each turn: if you played no [gold]Attack[/gold] cards last turn, choose a card from your draw pile and add it to your hand.",
+  "WUKONGMOD-MIND_LIKE_STILL_WATER_POWER.selectionScreenPrompt": "Choose a card to add to your hand.",
+  "WUKONGMOD-BRACE_SPIRIT_POWER.title": "Brace Up",
+  "WUKONGMOD-BRACE_SPIRIT_POWER.description": "Before you draw each turn: draw 1 card for each different debuff you have.",
+  "WUKONGMOD-BRACE_SPIRIT_POWER.smartDescription": "Before you draw each turn: draw 1 card for each different [gold]debuff[/gold] you have."
+}
